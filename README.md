@@ -1,2 +1,9 @@
 # HGC-GraphT
-HGC-GraphT uses multi-source data and combines Transformer with biological entity graphs to predict miRNA-disease associations.
+HGC-GraphT is a new method for miRNA-disease association prediction.
+
+## Environments
+- Python 3.6.15
+- numpy 1.19.5
+- torch 1.8.0
+- pandas 0.25.1
+- sklearn 0.22.1
